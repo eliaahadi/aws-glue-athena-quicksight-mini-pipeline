@@ -1,0 +1,6 @@
+order_id,order_date,customer_id,category,sku,quantity,revenue,country
+1001,2025-10-01,C001,Accessories,ACC-01,2,39.98,US
+1002,2025-10-01,C002,Apparel,APP-11,1,59.00,US
+1003,2025-10-01,C003,Accessories,ACC-02,3,72.00,CA
+1004,2025-10-01,C001,Footwear,SHOE-7,1,89.00,US
+1005,2025-10-01,C004,Accessories,ACC-03,5,120.00,GB
